@@ -1,0 +1,35 @@
+# Build outputs
+*.7z
+MDK-ARM/build/
+MDK-ARM/bin/
+MDK-ARM/obj/
+MDK-ARM/out/
+MDK-ARM/BaseProject/
+
+# Keil generated/intermediate files
+MDK-ARM/*.o
+MDK-ARM/*.d
+MDK-ARM/*.crf
+MDK-ARM/*.i
+MDK-ARM/*.txt
+MDK-ARM/*.lst
+MDK-ARM/*.map
+MDK-ARM/*.axf
+MDK-ARM/*.hex
+MDK-ARM/*.htm
+MDK-ARM/*.lnp
+MDK-ARM/*.sct
+MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+
+# IDE local state
+MDK-ARM/.claude/
+MDK-ARM/.cmsis/
+MDK-ARM/.vscode/launch.json
+MDK-ARM/.settings/
+MDK-ARM/.eide/log/
+MDK-ARM/.eide.usr.ctx.json
+
+# EIDE template
+*.ept
+*.eide-template
